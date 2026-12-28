@@ -50,7 +50,7 @@ if(VKC_BUILD_TESTS)
   enable_testing()
   # Plain assert() programs, no framework. GPU tests must SKIP (exit 0 with a message)
   # when no usable device exists. `ninja check` builds and runs all of them.
-  set(VKC_TESTS smoke embedded context range_allocator memory kernel graph math64 blocks blocks_math twiddle fft realtime image import)
+  set(VKC_TESTS smoke embedded context range_allocator memory kernel graph math64 blocks blocks_math twiddle fft realtime image import raster)
   set(VKC_TEST_TARGETS)
   foreach(t IN LISTS VKC_TESTS)
     add_executable(vkc_${t}_test tests/${t}_test.cc)
